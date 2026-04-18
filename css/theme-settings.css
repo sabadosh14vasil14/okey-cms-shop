@@ -1,0 +1,24 @@
+/**
+* Файл стилей для настройки шаблона.
+* Регистрировать этот файл для подключения в шаблоне не нужно
+*/
+
+:root {
+	--okay-button-color: #205e30;
+	--okay-button-text: #fff;
+	--okay-button-color-hover: #fff;
+	--okay-button-text-hover: #fff;
+	--okay-basic-company: #1ab517;
+	--okay-second-company: #222;
+	--okay-basic-company-text: #205e2f;
+	--okay-second-company-text: #e0e0e0;
+	--okay-bg: #080808;
+	--okay-body-text: #222;
+	--okay-body-heading: #222;
+	--okay-boxed-color: #fff;
+	--okay-boxed-text: #222;
+	--okay-button-second-color: #222;
+	--okay-button-second-text: #fff;
+	--okay-shadow-color: 0 2px 5px rgba(0, 0, 0, .3);
+	--okay-border-color: #dbdbdb;
+}
